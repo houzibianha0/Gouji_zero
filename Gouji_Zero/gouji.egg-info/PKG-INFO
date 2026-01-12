@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: gouji
+Version: 0.1.0
+Summary: Gouji Zero Environment
+Requires-Python: >=3.6
+Requires-Dist: numpy>=1.19.0
+Requires-Dist: torch>=1.8.0
+Requires-Dist: rlcard
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,12 @@
+README.md
+setup.py
+gouji/__init__.py
+gouji.egg-info/PKG-INFO
+gouji.egg-info/SOURCES.txt
+gouji.egg-info/dependency_links.txt
+gouji.egg-info/requires.txt
+gouji.egg-info/top_level.txt
+gouji/agents/__init__.py
+gouji/env/__init__.py
+gouji/game/__init__.py
+gouji/utils/__init__.py
